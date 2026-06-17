@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "797211209760",
+    "project_id": "scannusadaya",
+    "storage_bucket": "scannusadaya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797211209760:android:208c5b60edf61a3549cc45",
+        "android_client_info": {
+          "package_name": "com.example.scannusadaya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkq7oJyWRKgFvyt8_QcimOEimnE_T__1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
